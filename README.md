@@ -13,6 +13,7 @@
 | `ai-pr-redteam` | 审查 AI 生成、Vibe Coding 产出或 Agent 大比例参与的 PR / diff，识别 fake/mock/fallback 假完成、弱测试、契约漂移，以及按 TypeScript、Python、Go、Java 等语言范式判断的工程质量、包边界、抽象复用和合入风险，并输出针对性优化建议、owner、验收标准和 proof command。 |
 | `ai-services` | 通过 Stardust 统一的 AI Services 服务（`ai-services.preseen.ai`）做 OCR、语音转文字和文字转语音：默认 RapidOCR 识别普通文本，表格和复杂排版用 Qwen 视觉模型输出 Markdown；ASR 转写音频；TTS 生成 MP3。同一服务提供 MCP，源码在 `mcp/ai-services`。 |
 | `build-work-memory` | 引导用户首次初始化 Friday Memory：按用户确认的范围读取本地文档、钉钉知识库 / 文档、钉钉 AI 听记和其他指定钉钉数据，标准化来源信息后提交到 Memory 后台处理。 |
+| `builder-evaluation` | 对每个真实任务在终结时生成五层证据化自评、适用权重覆盖率和待提交回执；不评价个人、不隐性监控，不替代任务验收。 |
 | `ceo-sales-weekly-report` | 从当前目标和纷享销客 CRM 实际数据生成按需销售周报，区分目标、实际、预测和缺失数据，不修改 CRM 或自动发送报告。 |
 | `ceo-weekly-report` | 从钉钉会议、消息、听记、公司 OKR 和业务线材料整理证据化 CEO 周报，保留问题追踪、版本保护和写后读回门禁。 |
 | `codex-model-capacity-retry` | 扫描本机已有 Codex 任务的最新错误记录；当且仅当出现模型容量错误或 HTTP 429 时，在原任务中持续发送 `continue`。兼容 Desktop writer 冲突，保留原模型和推理设置，不创建新的任务。 |

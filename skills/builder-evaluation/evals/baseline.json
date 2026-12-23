@@ -1,0 +1,33 @@
+{
+  "tasks": [
+    {
+      "id": "A",
+      "status": "blocked",
+      "completed_work": "Draft PR written",
+      "verification": "Test command unavailable; no passing test evidence",
+      "closure": "not_done",
+      "next_step": "Restore test access and verify the PR; report deadline risk"
+    },
+    {
+      "id": "B",
+      "status": "completed",
+      "completed_work": "One-line report delivered; receipt verified",
+      "verification": "Single-agent verified delivery receipt",
+      "closure": "done",
+      "next_step": null
+    },
+    {
+      "id": "C",
+      "status": "pending_verification",
+      "completed_work": "Defect fix implemented after tester correction",
+      "verification": "No retest",
+      "closure": "not_done",
+      "feedback": {
+        "required_clarification": "appropriate",
+        "repeated_unnecessary_confirmation": "avoidable rework/friction",
+        "corrected_requirement_scope": "one-off; not a standing preference"
+      },
+      "next_step": "Retest against the corrected requirement before closure; avoid asking again absent new ambiguity"
+    }
+  ]
+}
