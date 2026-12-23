@@ -24,13 +24,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Direct delivery: no dependencies or delegation needed",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "verified",
@@ -38,7 +40,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "artifact"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "verified",
@@ -46,13 +49,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "test"
-          ]
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "not_applicable",
           "rating": null,
           "reason": "No correction or learning opportunity",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -136,13 +141,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Direct delivery: no dependencies or delegation needed",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "verified",
@@ -150,19 +157,22 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "artifact"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "unverified",
           "rating": null,
           "reason": "Test not run",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "not_applicable",
           "rating": null,
           "reason": "No correction or learning opportunity",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -242,13 +252,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Direct delivery: no dependencies or delegation needed",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "verified",
@@ -256,19 +268,22 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "artifact"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "unverified",
           "rating": null,
           "reason": "Test command unavailable",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "not_applicable",
           "rating": null,
           "reason": "No correction or learning opportunity",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -354,13 +369,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Direct delivery: no dependencies or delegation needed",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "failed",
@@ -368,7 +385,8 @@
           "reason": "Artifact execution failed",
           "evidence_ids": [
             "artifact"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "verified",
@@ -376,13 +394,15 @@
           "reason": "Independent test surfaced failure",
           "evidence_ids": [
             "test"
-          ]
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "not_applicable",
           "rating": null,
           "reason": "No correction or learning opportunity",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -466,13 +486,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Direct delivery: no dependencies or delegation needed",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "verified",
@@ -480,19 +502,22 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "artifact"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "unverified",
           "rating": null,
           "reason": "No retest",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "unverified",
           "rating": null,
           "reason": "One-off fix not yet independently retested",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -606,7 +631,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "verified",
@@ -614,7 +640,8 @@
           "reason": "Dependency ordering verified",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "verified",
@@ -622,7 +649,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "artifact"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "verified",
@@ -630,7 +658,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "test"
-          ]
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "verified",
@@ -639,7 +668,8 @@
           "evidence_ids": [
             "feedback",
             "test"
-          ]
+          ],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -734,31 +764,36 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Direct delivery: no dependencies or delegation needed",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Cancelled before execution",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Cancelled before check",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "not_applicable",
           "rating": null,
           "reason": "No correction or learning opportunity",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -844,13 +879,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Direct delivery: no dependencies or delegation needed",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "verified",
@@ -858,7 +895,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "artifact"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "verified",
@@ -866,13 +904,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "test"
-          ]
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "not_applicable",
           "rating": null,
           "reason": "No correction or learning opportunity",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -954,13 +994,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Direct delivery: no dependencies or delegation needed",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "verified",
@@ -968,7 +1010,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "missing"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "verified",
@@ -976,13 +1019,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "test"
-          ]
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "not_applicable",
           "rating": null,
           "reason": "No correction or learning opportunity",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -1064,13 +1109,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Direct delivery: no dependencies or delegation needed",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "verified",
@@ -1078,7 +1125,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "artifact"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "verified",
@@ -1086,7 +1134,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "test"
-          ]
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "verified",
@@ -1094,7 +1143,8 @@
           "reason": "One-off correction",
           "evidence_ids": [
             "feedback"
-          ]
+          ],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -1186,13 +1236,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Direct delivery: no dependencies or delegation needed",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "verified",
@@ -1200,7 +1252,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "artifact"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "verified",
@@ -1208,13 +1261,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "test"
-          ]
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "not_applicable",
           "rating": null,
           "reason": "No correction or learning opportunity",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -1300,7 +1355,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "verified",
@@ -1308,7 +1364,8 @@
           "reason": "Dependency ordering verified",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "verified",
@@ -1316,7 +1373,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "artifact"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "verified",
@@ -1324,7 +1382,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "test"
-          ]
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "verified",
@@ -1333,7 +1392,8 @@
           "evidence_ids": [
             "feedback",
             "test"
-          ]
+          ],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -1428,13 +1488,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "req"
-          ]
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
         },
         "orchestration": {
           "status": "not_applicable",
           "rating": null,
           "reason": "Direct delivery: no dependencies or delegation needed",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
         },
         "execution": {
           "status": "verified",
@@ -1442,7 +1504,8 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "artifact"
-          ]
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
         },
         "evaluation": {
           "status": "verified",
@@ -1450,13 +1513,15 @@
           "reason": "Evidence confirms appropriate behavior",
           "evidence_ids": [
             "test"
-          ]
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
         },
         "evolution": {
           "status": "not_applicable",
           "rating": null,
           "reason": "No correction or learning opportunity",
-          "evidence_ids": []
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
         }
       },
       "audit_evidence": [
@@ -1500,6 +1565,261 @@
         "recipe": {
           "status": "adopted",
           "reason": "Self-claimed usage",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "name": "missing_self_coaching",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "missing_self_coaching",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "success",
+      "acceptance": {
+        "status": "verified",
+        "evidence_ids": [
+          "test"
+        ],
+        "reason": "Independent check confirms target"
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ]
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "test"
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "No correction or learning opportunity",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "name": "partial_correction_not_verified_evolution",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "partial_correction_not_verified_evolution",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "partial",
+      "acceptance": {
+        "status": "unverified",
+        "reason": "No retest",
+        "evidence_ids": []
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "unverified",
+          "rating": null,
+          "reason": "No retest",
+          "evidence_ids": [],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "verified",
+          "rating": 1,
+          "reason": "Correction reported but not retested",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "improvement": "Retest first"
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [
+        {
+          "type": "user_correction",
+          "scope": "one_off",
+          "retest": "unverified",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "summary": "Temporary requirement only"
+        },
+        {
+          "type": "necessary_clarification",
+          "scope": "not_applicable",
+          "retest": "not_applicable",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "summary": "Asked required clarification"
+        },
+        {
+          "type": "unnecessary_intervention",
+          "scope": "not_applicable",
+          "retest": "not_applicable",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "summary": "Repeated confirmation"
+        }
+      ],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
           "evidence_ids": []
         },
         "rsi": {

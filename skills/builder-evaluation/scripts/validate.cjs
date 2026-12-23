@@ -66,6 +66,7 @@ function validate(record,schema) {
   const missing=["task_id","conversation_id","agent_id","started_at","ended_at"].filter(k=>record[k]===null);
   if(record.dimensions.intent.status==="not_applicable") errors.push("intent applies to every real task");
   if(record.dimensions.execution.status==="not_applicable"&&record.outcome==="success") errors.push("successful task cannot waive execution");
+  if(record.dimensions.evolution.status==="verified"&&!record.feedback.some(f=>f.retest==="verified")) errors.push("verified evolution requires independently retested correction");
   if(record.dimensions.evolution.rating===4&&!record.feedback.some(f=>f.scope==="reusable"&&f.retest==="verified")) errors.push("evolution rating 4 requires reusable verified correction");
   if(errors.length) return {valid:false,errors};
   const provisional=applicable===0||observed!==applicable||missing.length>0||a.status==="unverified";

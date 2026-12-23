@@ -152,7 +152,8 @@
             "status",
             "rating",
             "reason",
-            "evidence_ids"
+            "evidence_ids",
+            "improvement"
           ],
           "properties": {
             "status": {
@@ -188,6 +189,11 @@
                 "maxLength": 128
               },
               "maxItems": 100
+            },
+            "improvement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
             }
           }
         },
@@ -198,7 +204,8 @@
             "status",
             "rating",
             "reason",
-            "evidence_ids"
+            "evidence_ids",
+            "improvement"
           ],
           "properties": {
             "status": {
@@ -234,6 +241,11 @@
                 "maxLength": 128
               },
               "maxItems": 100
+            },
+            "improvement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
             }
           }
         },
@@ -244,7 +256,8 @@
             "status",
             "rating",
             "reason",
-            "evidence_ids"
+            "evidence_ids",
+            "improvement"
           ],
           "properties": {
             "status": {
@@ -280,6 +293,11 @@
                 "maxLength": 128
               },
               "maxItems": 100
+            },
+            "improvement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
             }
           }
         },
@@ -290,7 +308,8 @@
             "status",
             "rating",
             "reason",
-            "evidence_ids"
+            "evidence_ids",
+            "improvement"
           ],
           "properties": {
             "status": {
@@ -326,6 +345,11 @@
                 "maxLength": 128
               },
               "maxItems": 100
+            },
+            "improvement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
             }
           }
         },
@@ -336,7 +360,8 @@
             "status",
             "rating",
             "reason",
-            "evidence_ids"
+            "evidence_ids",
+            "improvement"
           ],
           "properties": {
             "status": {
@@ -372,6 +397,11 @@
                 "maxLength": 128
               },
               "maxItems": 100
+            },
+            "improvement": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
             }
           }
         }
