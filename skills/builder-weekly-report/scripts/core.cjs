@@ -89,7 +89,7 @@ function aggregate(records,w){
   }
   return {observed_unique_agents:agents.length||null,observed_unique_sessions:new Set(agents.map(([,i])=>i.session)).size||null,observed_subagents:agents.length?agents.filter(([,x])=>x.parent).length:null,sources,issues:bad,metrics:{measured_active:metrics("active"),codex_turn_elapsed_proxy:metrics("turn_proxy"),request_active_proxy:metrics("request_proxy")}};
 }
-function summarizeReports(entries,w){
+function summarizeReports(entries,w,topN=3){
   const byId=new Map();let rejected=0,duplicates=0,conflicts=0;const conflicted=new Set();
   for(const e of entries){
     const r=e?.record,v=e?.validation;
@@ -99,20 +99,22 @@ function summarizeReports(entries,w){
   }
   const outcomes=Object.create(null), dimensions=Object.create(null), cosens={memory:Object.create(null),recipe:Object.create(null),rsi:Object.create(null)}, feedback=Object.create(null);let provisional=0,qualitySum=0,qualityN=0;
   const increment=(m,k)=>m[k]=(m[k]||0)+1;
-  const local=[];
+  const local=[],highlights=[],unscoredHighlights=[];
   for(const [id,e] of byId){if(conflicted.has(id))continue;const {record:r,validation:v}=e;
     increment(outcomes,r.outcome);
     const evidence=new Map((r.audit_evidence||[]).map(i=>[i.id,i])); const ev=new Set(evidence.keys());
     const hasEvidence=x=>x?.evidence_ids?.length&&x.evidence_ids.every(k=>ev.has(k));
     if(v.provisional||!Number.isFinite(v.task_quality_score)||v.task_quality_score<0||v.task_quality_score>100)provisional++;else{qualityN++;qualitySum+=v.task_quality_score;}
     const changes=[];
-    const actions={intent:"Clarify goal and acceptance before running.",orchestration:"Split dependencies or reuse a relevant tested Recipe.",execution:"Capture deliverable and execution receipts.",evaluation:"Add executable checks or independent readback.",evolution:"Retest a correction and retain only reusable learning."};
+    const actions={intent:"Next prompt: state the goal, constraints, context/Memory and observable acceptance before delegating.",orchestration:"Next task: split independent work only where useful, use a relevant verified Recipe, then merge and independently check.",execution:"Next task: select tools suited to the required action and request verifiable artifact/readback rather than progress claims.",evaluation:"Next instruction: specify an executable test or independent readback and require evidence before marking done.",evolution:"Next iteration: retest the correction; reuse a verified Recipe for repeated work rather than blindly remembering a one-off."};
     for(const k of Object.keys(actions)){const d=r.dimensions?.[k];let status=d?.status??"unknown";if(["verified","failed"].includes(status)&&!hasEvidence(d))status="unknown";increment(dimensions[k]??=Object.create(null),status);
-      if(status!=="not_applicable"&&(status!=="verified"||d.rating<3))changes.push({dimension:k,action:actions[k]});}
+      if(status!=="not_applicable"&&(status!=="verified"||d.rating<3))changes.push({dimension:k,evidence_ids:d?.evidence_ids??[],action:["verified","failed"].includes(status)?actions[k]:"Collect task-specific evidence for "+k+" before diagnosing a Builder improvement."});}
     for(const k of Object.keys(cosens)){const x=r.cosens?.[k];let status=x?.status??"unknown";if(["used","adopted","queued","replay_failed","published_verified"].includes(status)&&!hasEvidence(x))status="unknown";if(status==="adopted"&&!x.evidence_ids.some(i=>evidence.get(i)?.kind==="recipe"))status="unknown";if(status==="published_verified"&&!x.evidence_ids.some(i=>["test","review"].includes(evidence.get(i)?.kind)))status="unknown";increment(cosens[k],status);}
     for(const f of r.feedback||[])if(hasEvidence(f))increment(feedback,f.type+":"+f.retest);
+    const share=e.sharing; if(share?.approved_team_summary===true&&r.acceptance?.status==="verified"&&r.outcome==="success"&&hasEvidence(r.acceptance)){const safeText=x=>typeof x==="string"&&x.trim()?x.trim().slice(0,300):"unknown";const highlight={title:safeText(share.title),outcome_summary:safeText(share.summary),artifact_summary:safeText(share.artifact_summary),acceptance:"verified",quality_score:!v.provisional&&Number.isFinite(v.task_quality_score)&&v.task_quality_score>=0&&v.task_quality_score<=100?v.task_quality_score:null,coverage_percent:Number.isFinite(v.coverage?.percent)?v.coverage.percent:null,five_layer_strengths:Object.entries(r.dimensions||{}).filter(([k,d])=>d.status==="verified"&&d.rating>=3&&hasEvidence(d)).map(([k])=>k)};if(highlight.quality_score!==null&&highlight.coverage_percent===100)highlights.push(highlight);else unscoredHighlights.push({...highlight,quality_score:null,rank:null});}
     local.push({task_id:id,outcome:r.outcome,task_quality_score:v.provisional?null:v.task_quality_score??null,coverage:v.coverage??null,dimensions:Object.fromEntries(Object.entries(r.dimensions||{}).map(([key,dim])=>[key,{status:dim.status,rating:dim.rating,evidence_ids:dim.evidence_ids??[]}])),coaching_actions:changes});
   }
-  return {aggregate:{reported_tasks:local.length,quality_score_mean:qualityN?qualitySum/qualityN:null,scored_tasks:qualityN,provisional_tasks:provisional,outcomes,dimensions,cosens,feedback,rejected,duplicates,conflicts},local};
+  highlights.sort((a,b)=>b.quality_score-a.quality_score||a.title.localeCompare(b.title));
+  return {highlights:{top:highlights.slice(0,topN).map((x,i)=>({...x,rank:i+1})),verified_unscored:unscoredHighlights.slice(0,topN),candidate_count:highlights.length,note:"Task quality only, not employees; employee-approved summaries only. No unpublished/raw records."},aggregate:{reported_tasks:local.length,quality_score_mean:qualityN?qualitySum/qualityN:null,scored_tasks:qualityN,provisional_tasks:provisional,outcomes,dimensions,cosens,feedback,rejected,duplicates,conflicts},local};
 }
 module.exports={windowFor,codexEvents,aggregate,summarizeReports};
