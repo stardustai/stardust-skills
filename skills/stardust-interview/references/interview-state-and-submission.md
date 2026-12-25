@@ -45,8 +45,10 @@
 
 自动任务以 `candidate_id + target_round` 定位目标，`interview_id` 仅在已存在时附加：
 
-- prompt 必须包含候选人姓名、岗位、candidate_id、目标轮次和面试官；有 interview_id 时再包含该 ID。
-- 每次运行先刷新 `get_interview_context`，再刷新 `list_candidate_interviews`。
+- 复用当前任务 ID，不重复建任务。prompt 固定指令：按本 skill 处理；禁止登录、登出、OAuth、重复预检、另开子任务；禁止全盘搜索。仅携带以下动态状态，不携带凭证、简历或转写：
+  `candidate_id | target_round | interview_id（已有时） | taskUuid（已知时） | permission_state | auth_preflight={state,checked_at,login_attempted}`
+- 读取父线程最新状态；仅 ready 且工具可用时按目标 ID 正常刷新 get_interview_context 和 list_candidate_interviews。缺状态、工具不可用或认证失败时停止小青步骤，回报主线程一次，状态不变静默。状态不是凭证或写入授权。可独立完成的 DWS 查询不受影响。
+- 听记标题和日期取自该轮排期，不猜测；已知 taskUuid 直接读取。只更新本任务已核实的定位及权限状态。
 - 已核实本轮取消且无替代场次时结束该候选人该轮的复盘任务；只取消跟进自动化，不改面试日历或小青记录。
 - 没有目标轮记录时继续检索 DWS 和生成草稿，不通知 HR 补记录。
 - 只有线程里已经存在对该版面评的明确提交确认，自动任务才可写入。
