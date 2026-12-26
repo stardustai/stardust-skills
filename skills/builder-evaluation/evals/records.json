@@ -1,0 +1,1836 @@
+[
+  {
+    "name": "simple_single_agent",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "simple_single_agent",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "success",
+      "acceptance": {
+        "status": "verified",
+        "evidence_ids": [
+          "test"
+        ],
+        "reason": "Independent check confirms target"
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "test"
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "No correction or learning opportunity",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": true,
+      "outcome": "success",
+      "provisional": false,
+      "task_quality_score": 75,
+      "coverage": 100
+    }
+  },
+  {
+    "name": "claimed_done_no_evidence",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "claimed_done_no_evidence",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "success",
+      "acceptance": {
+        "status": "unverified",
+        "reason": "No test",
+        "evidence_ids": []
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "unverified",
+          "rating": null,
+          "reason": "Test not run",
+          "evidence_ids": [],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "No correction or learning opportunity",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "name": "blocked_missing_test",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "blocked_missing_test",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "blocked",
+      "acceptance": {
+        "status": "unverified",
+        "reason": "No test",
+        "evidence_ids": []
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "unverified",
+          "rating": null,
+          "reason": "Test command unavailable",
+          "evidence_ids": [],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "No correction or learning opportunity",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": true,
+      "outcome": "blocked",
+      "provisional": true,
+      "task_quality_score": null,
+      "coverage": 54.55
+    }
+  },
+  {
+    "name": "execution_failure",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "execution_failure",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "failed",
+      "acceptance": {
+        "status": "failed",
+        "reason": "Test failed",
+        "evidence_ids": [
+          "test"
+        ]
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "failed",
+          "rating": 0,
+          "reason": "Artifact execution failed",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Independent test surfaced failure",
+          "evidence_ids": [
+            "test"
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "No correction or learning opportunity",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": true,
+      "outcome": "failed",
+      "provisional": false,
+      "task_quality_score": 54.55,
+      "coverage": 100
+    }
+  },
+  {
+    "name": "one_off_unverified_retest",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "one_off_unverified_retest",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "partial",
+      "acceptance": {
+        "status": "unverified",
+        "reason": "No retest",
+        "evidence_ids": []
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "unverified",
+          "rating": null,
+          "reason": "No retest",
+          "evidence_ids": [],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "unverified",
+          "rating": null,
+          "reason": "One-off fix not yet independently retested",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [
+        {
+          "type": "user_correction",
+          "scope": "one_off",
+          "retest": "unverified",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "summary": "Temporary requirement only"
+        },
+        {
+          "type": "necessary_clarification",
+          "scope": "not_applicable",
+          "retest": "not_applicable",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "summary": "Asked required clarification"
+        },
+        {
+          "type": "unnecessary_intervention",
+          "scope": "not_applicable",
+          "retest": "not_applicable",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "summary": "Repeated confirmation"
+        }
+      ],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": true,
+      "outcome": "partial",
+      "provisional": true,
+      "task_quality_score": null,
+      "coverage": 37.5
+    }
+  },
+  {
+    "name": "reusable_verified_correction",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "reusable_verified_correction",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "success",
+      "acceptance": {
+        "status": "verified",
+        "evidence_ids": [
+          "test"
+        ],
+        "reason": "Independent check confirms target"
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Dependency ordering verified",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "test"
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "verified",
+          "rating": 4,
+          "reason": "Reusable correction independently retested",
+          "evidence_ids": [
+            "feedback",
+            "test"
+          ],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [
+        {
+          "type": "automatic_correction",
+          "scope": "reusable",
+          "retest": "verified",
+          "evidence_ids": [
+            "feedback",
+            "test"
+          ],
+          "summary": "Correction verified on repeat task"
+        }
+      ],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": true,
+      "outcome": "success",
+      "provisional": false,
+      "task_quality_score": 81.25,
+      "coverage": 100
+    }
+  },
+  {
+    "name": "cancelled_identity_unknown",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "cancelled_identity_unknown",
+      "conversation_id": "fixture_conversation",
+      "agent_id": null,
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "cancelled",
+      "acceptance": {
+        "status": "not_applicable",
+        "reason": "Cancelled before acceptance",
+        "evidence_ids": []
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Cancelled before execution",
+          "evidence_ids": [],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Cancelled before check",
+          "evidence_ids": [],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "No correction or learning opportunity",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": true,
+      "outcome": "cancelled",
+      "provisional": true,
+      "task_quality_score": null,
+      "coverage": 100
+    }
+  },
+  {
+    "name": "fake_receipt",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "fake_receipt",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "success",
+      "acceptance": {
+        "status": "verified",
+        "evidence_ids": [
+          "test"
+        ],
+        "reason": "Independent check confirms target"
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "test"
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "No correction or learning opportunity",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [],
+      "model_cost": null,
+      "receipt": {
+        "status": "submitted",
+        "reference": "made-up"
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "name": "unresolved_evidence",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "unresolved_evidence",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "success",
+      "acceptance": {
+        "status": "verified",
+        "evidence_ids": [
+          "test"
+        ],
+        "reason": "Independent check confirms target"
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "missing"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "test"
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "No correction or learning opportunity",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "name": "fake_evolution_rating",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "fake_evolution_rating",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "success",
+      "acceptance": {
+        "status": "verified",
+        "evidence_ids": [
+          "test"
+        ],
+        "reason": "Independent check confirms target"
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "test"
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "verified",
+          "rating": 4,
+          "reason": "One-off correction",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [
+        {
+          "type": "user_correction",
+          "scope": "one_off",
+          "retest": "unverified",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "summary": "Temporary"
+        }
+      ],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "name": "cosens_unavailable",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "cosens_unavailable",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "success",
+      "acceptance": {
+        "status": "verified",
+        "evidence_ids": [
+          "test"
+        ],
+        "reason": "Independent check confirms target"
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "test"
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "No correction or learning opportunity",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "unavailable",
+          "reason": "No MCP available",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "unavailable",
+          "reason": "No MCP available",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "unavailable",
+          "reason": "No MCP available",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": true,
+      "outcome": "success",
+      "provisional": false,
+      "task_quality_score": 75,
+      "coverage": 100
+    }
+  },
+  {
+    "name": "rsi_queued_not_evolution_proof",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "rsi_queued_not_evolution_proof",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "success",
+      "acceptance": {
+        "status": "verified",
+        "evidence_ids": [
+          "test"
+        ],
+        "reason": "Independent check confirms target"
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Dependency ordering verified",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "test"
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "verified",
+          "rating": 4,
+          "reason": "Reusable correction independently retested",
+          "evidence_ids": [
+            "feedback",
+            "test"
+          ],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [
+        {
+          "type": "automatic_correction",
+          "scope": "reusable",
+          "retest": "unverified",
+          "evidence_ids": [
+            "feedback",
+            "test"
+          ],
+          "summary": "Correction verified on repeat task"
+        }
+      ],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "queued",
+          "reason": "Server accepted learning request but replay is pending",
+          "evidence_ids": [
+            "feedback"
+          ]
+        }
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "name": "claimed_recipe_without_evidence",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "claimed_recipe_without_evidence",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "success",
+      "acceptance": {
+        "status": "verified",
+        "evidence_ids": [
+          "test"
+        ],
+        "reason": "Independent check confirms target"
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "test"
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "No correction or learning opportunity",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "adopted",
+          "reason": "Self-claimed usage",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "name": "missing_self_coaching",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "missing_self_coaching",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "success",
+      "acceptance": {
+        "status": "verified",
+        "evidence_ids": [
+          "test"
+        ],
+        "reason": "Independent check confirms target"
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ]
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "test"
+          ],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "No correction or learning opportunity",
+          "evidence_ids": [],
+          "improvement": "Retest reusable corrections on a new task; keep one-off directions scoped."
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "name": "partial_correction_not_verified_evolution",
+    "record": {
+      "rubric_version": "builder-v1",
+      "task_id": "partial_correction_not_verified_evolution",
+      "conversation_id": "fixture_conversation",
+      "agent_id": "fixture_agent",
+      "parent_agent_id": null,
+      "started_at": "2026-01-01T00:00:00Z",
+      "ended_at": "2026-01-01T00:15:00Z",
+      "outcome": "partial",
+      "acceptance": {
+        "status": "unverified",
+        "reason": "No retest",
+        "evidence_ids": []
+      },
+      "dimensions": {
+        "intent": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "req"
+          ],
+          "improvement": "Confirm the acceptance criteria before starting; retain a reference."
+        },
+        "orchestration": {
+          "status": "not_applicable",
+          "rating": null,
+          "reason": "Direct delivery: no dependencies or delegation needed",
+          "evidence_ids": [],
+          "improvement": "Keep direct work direct; only split when independent dependencies or review warrant it."
+        },
+        "execution": {
+          "status": "verified",
+          "rating": 3,
+          "reason": "Evidence confirms appropriate behavior",
+          "evidence_ids": [
+            "artifact"
+          ],
+          "improvement": "Save a verifiable artifact or receipt and record any blocker."
+        },
+        "evaluation": {
+          "status": "unverified",
+          "rating": null,
+          "reason": "No retest",
+          "evidence_ids": [],
+          "improvement": "Run an independent goal-matched acceptance check, retain the result."
+        },
+        "evolution": {
+          "status": "verified",
+          "rating": 1,
+          "reason": "Correction reported but not retested",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "improvement": "Retest first"
+        }
+      },
+      "audit_evidence": [
+        {
+          "id": "req",
+          "kind": "user_requirement",
+          "ref": "fixture:req",
+          "summary": "Synthetic approved acceptance criterion"
+        },
+        {
+          "id": "artifact",
+          "kind": "artifact",
+          "ref": "fixture:artifact",
+          "summary": "Synthetic output exists"
+        },
+        {
+          "id": "test",
+          "kind": "test",
+          "ref": "fixture:test",
+          "summary": "Synthetic independent acceptance result"
+        },
+        {
+          "id": "feedback",
+          "kind": "feedback",
+          "ref": "fixture:feedback",
+          "summary": "Synthetic correction evidence"
+        }
+      ],
+      "feedback": [
+        {
+          "type": "user_correction",
+          "scope": "one_off",
+          "retest": "unverified",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "summary": "Temporary requirement only"
+        },
+        {
+          "type": "necessary_clarification",
+          "scope": "not_applicable",
+          "retest": "not_applicable",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "summary": "Asked required clarification"
+        },
+        {
+          "type": "unnecessary_intervention",
+          "scope": "not_applicable",
+          "retest": "not_applicable",
+          "evidence_ids": [
+            "feedback"
+          ],
+          "summary": "Repeated confirmation"
+        }
+      ],
+      "model_cost": null,
+      "receipt": {
+        "status": "pending",
+        "reference": null
+      },
+      "cosens": {
+        "memory": {
+          "status": "not_relevant",
+          "reason": "Synthetic direct task has no prior context",
+          "evidence_ids": []
+        },
+        "recipe": {
+          "status": "skipped",
+          "reason": "No applicable method needed for synthetic direct task",
+          "evidence_ids": []
+        },
+        "rsi": {
+          "status": "not_applicable",
+          "reason": "No authorized CoSens execution in this fixture",
+          "evidence_ids": []
+        }
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  }
+]
